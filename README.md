@@ -78,3 +78,61 @@ Chaque agent est **autonome**, doté de sa propre logique comportementale, et in
 ```bash
 # Cloner le dépôt
 git clone https://github.com/krikounoureddine/AgentTrade---Application-IA-Multi-Agents-.git
+```
+
+Importer le projet dans Eclipse
+
+Ajouter les bibliothèques JADE au projet
+
+Configurer la plateforme JADE
+
+Lancer le conteneur principal
+
+Démarrer les agents (Acheteur, Vendeur, Fournisseur)
+
+▶️ Utilisation
+
+Démarrer la plateforme JADE
+
+Lancer les agents depuis l’application
+
+Observer la communication inter-agents
+
+Suivre le cycle automatisé de gestion des commandes
+
+Analyser les décisions et négociations des agents
+
+Le système fonctionne de manière autonome et distribuée, sans contrôle centralisé.
+
+🤝 Contribution
+
+Les contributions sont les bienvenues :
+
+Forker le projet
+
+Créer une branche (feature/amelioration)
+
+Committer vos changements
+
+Ouvrir une Pull Request
+
+📜 Licence
+
+Ce projet est sous licence MIT.
+Vous êtes libre de l’utiliser, le modifier et le distribuer.
+
+📫 Contact
+
+👤 Noureddine Krikou
+💼 Développeur Java / Full Stack
+🌐 GitHub : https://github.com/krikounoureddine
+
+⭐ Pourquoi AgentTrade ?
+
+✔ Mise en œuvre concrète des systèmes multi-agents (MAS)
+✔ Maîtrise du framework JADE et des normes FIPA-ACL
+✔ Application réelle de l’IA distribuée
+✔ Automatisation intelligente des processus métiers
+✔ Projet avancé pour recruteurs IA / Java / systèmes distribués
+
+⭐ N’hésitez pas à laisser une étoile si le projet vous plaît !
